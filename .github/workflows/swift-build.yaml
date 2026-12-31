@@ -13,7 +13,7 @@ jobs:
     steps:
     # Use the Swift that ships with the runner's Xcode. An older standalone
     # toolchain crashes on the newer SDK's module interfaces.
-    - uses: actions/checkout@v5
+    - uses: actions/checkout@v7
     - name: Swift version
       run: swift --version
     - name: Build
